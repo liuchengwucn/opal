@@ -1,0 +1,11 @@
+name = "proetale"
+# Hand-edited: Challenge/Solution are reference libraries under srcDir=Comparator
+# with no matching seed .lean at the checkout root, and the metrics import-closure
+# logic does not understand srcDir, so this is narrowed to the main library Proetale.
+root_modules = ["Proetale"]
+blueprint_src = "blueprint/ProetaleBlueprint/Chapters"
+frontend = "verso-blueprint"
+axiom_whitelist = []
+build_timeout_sec = 7200
+fingerprint_timeout_sec = 1800
+mathlib_cache = true

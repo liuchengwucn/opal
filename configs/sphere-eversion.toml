@@ -1,0 +1,7 @@
+name = "sphere-eversion"
+root_modules = ["SphereEversion"]
+blueprint_src = "blueprint/src"
+axiom_whitelist = []            # project-level assumption axioms (only FLT needs them)
+build_timeout_sec = 7200
+fingerprint_timeout_sec = 1800
+mathlib_cache = true            # run `lake exe cache get` before building

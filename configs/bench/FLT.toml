@@ -1,0 +1,9 @@
+name = "FLT"
+root_modules = ["FLT"]
+blueprint_src = "blueprint-verso/FLTBlueprint/Chapters"
+frontend = "verso-blueprint"
+axiom_whitelist = []
+build_timeout_sec = 7200
+fingerprint_timeout_sec = 1800
+mathlib_cache = true
+suppress_blueprint = true

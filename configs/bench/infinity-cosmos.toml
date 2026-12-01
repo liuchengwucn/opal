@@ -1,0 +1,8 @@
+name = "infinity-cosmos"
+root_modules = ["InfinityCosmos"]
+blueprint_src = "blueprint/src"
+frontend = "leanblueprint"
+axiom_whitelist = []
+build_timeout_sec = 7200
+fingerprint_timeout_sec = 1800
+mathlib_cache = true

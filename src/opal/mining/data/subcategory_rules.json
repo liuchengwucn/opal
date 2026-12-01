@@ -1,0 +1,11 @@
+[
+  {"label": "golf", "patterns": ["\\bgolf", "\\bsimplif", "\\btid(y|ied)\\b", "\\bshorten", "\\buse[sd]? .{0,12}(gcongr|grw|grind|fun_prop|positivity|omega|aesop)", "replace .* (with|by) .{0,4}(simp\\b|gcongr|grw|grind|aesop|omega)"]},
+  {"label": "move-split", "patterns": ["\\bmove[sd]?\\b", "\\bsplit\\b", "swap import", "reorgani[sz]e", "\\bupstream\\b", "(reduce|trim|minimi[sz]e)\\w* imports?", "\\bshake\\b", "(don.t|do not|avoid|delay|stop) import", "\\bredistribute"]},
+  {"label": "remove-dedup", "patterns": ["\\bremoves?\\b", "\\bdeletes?\\b", "dedup", "duplicat", "\\bunused\\b", "redundant", "clean ?up"]},
+  {"label": "generalize", "patterns": ["generali[sz]e", "\\bweaken", "\\brelax", "drop .*(hypothes|assumption)"]},
+  {"label": "api-consistency", "patterns": ["\\brenames?\\b", "\\bdeprecate\\b", "\\bdeprecating\\b", "\\bdeprecations?\\b", "consisten", "\\balign\\b", "\\bmatch(es)?\\b", "\\bredefin", "\\bunif(y|ies|ied)", "\\bnotation\\b", "\\bnamespaces?\\b", "\\bunnamespace", "autoparam", "norm_cast", "\\bnaming\\b", "to_additive", "\\bprotected\\b", "\\balias\\b", "missing .{0,20}lemmas"]},
+  {"label": "perf", "patterns": ["speed ?up", "\\bfaster\\b", "fast_instance", "shortcut instance", "instance priorit", "\\bperformance\\b"]},
+  {"label": "infra", "patterns": ["\\bbump", "update .*dependencies", "nolints?\\b", "toolchain", "\\bnightly\\b", "backport", "\\bci\\b", "github action", "workflows?\\b", "adaptations? for", "lean4#\\d", "batteries#\\d", "\\bzulip\\b", "\\bbot\\b", "\\blinter\\b", "\\bcache\\b"]},
+  {"label": "port-cleanup", "patterns": ["porting note", "mathport"]},
+  {"label": "docs-style", "patterns": ["typo", "docstring", "doc-string", "whitespace", "spelling", "indentation", "markdown"]}
+]

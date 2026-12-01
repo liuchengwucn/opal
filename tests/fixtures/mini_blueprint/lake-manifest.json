@@ -1,0 +1,6 @@
+{"version": "1.2.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "mini_blueprint",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

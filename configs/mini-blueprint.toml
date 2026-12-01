@@ -1,0 +1,7 @@
+name = "mini-blueprint"
+root_modules = ["MiniBlueprint"]
+blueprint_src = "blueprint/src"
+axiom_whitelist = []
+build_timeout_sec = 300
+fingerprint_timeout_sec = 300
+mathlib_cache = false

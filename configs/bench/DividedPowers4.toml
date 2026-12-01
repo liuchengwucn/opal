@@ -1,0 +1,7 @@
+name = "DividedPowers4"
+root_modules = ["DividedPowers"]
+blueprint_src = "blueprint/src"
+axiom_whitelist = []
+build_timeout_sec = 7200
+fingerprint_timeout_sec = 1800
+mathlib_cache = true

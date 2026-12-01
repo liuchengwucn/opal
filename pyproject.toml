@@ -1,0 +1,39 @@
+[project]
+name = "opal"
+version = "1.0.0"
+description = "OPAL: repository-level, metric-driven proof optimization for Lean blueprint projects"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.13"
+dependencies = [
+    "huggingface_hub>=0.34",
+]
+
+[project.optional-dependencies]
+agent = ["claude-agent-sdk==0.2.120", "anyio>=4"]
+mining = ["pandas>=2.2,<3", "matplotlib>=3.9", "scipy>=1.14", "tabulate>=0.9", "requests>=2.32"]
+
+[project.scripts]
+opal = "opal.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[[tool.uv.index]]
+name = "pypi"
+url = "https://pypi.org/simple"
+default = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/opal"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"lean" = "opal/_lean"
+
+[tool.pytest.ini_options]
+markers = ["lean: requires a Lean toolchain and real project builds"]
+addopts = "-m 'not lean'"

@@ -1,0 +1,41 @@
+name = "mini-blueprint-golf"
+project_config = "configs/mini-blueprint-harness.toml"
+
+[source]
+kind = "fixture"
+path = "tests/fixtures/mini_blueprint_harness"
+
+[task]
+objective = "code_tokens"
+prompt_template = "src/opal/harness/prompts/golf_code_tokens.md"
+agent_tier = "fast"
+# env-tier self-testing (on for the mini project too, so the cheap end-to-end run exercises this path)
+agent_env_baseline = true
+
+[budget]
+max_cost_usd = 2.0
+max_turns = 150
+wall_clock_sec = 2400
+
+[agent]
+kind = "claude-sdk"
+model = ""            # empty = SDK default model
+
+[sandbox]
+provider = "docker"
+image = "ghcr.io/liuchengwucn/opal-harness:1.0"
+# ANTHROPIC_AUTH_TOKEN for bearer-auth endpoints; ANTHROPIC_API_KEY for the Anthropic API
+env_passthrough = ["ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_API_KEY", "CLAUDE_CODE_OAUTH_TOKEN", "ANTHROPIC_BASE_URL", "ANTHROPIC_SMALL_FAST_MODEL"]
+
+[verify]
+tier = "env"
+# The gate runs contract/measure in throwaway containers (arbitrary lakefile code in
+# the agent's output never runs on the host); the image defaults to [sandbox].image.
+# On restricted networks add proxy = "http://host.docker.internal:<port>"
+provider = "docker"
+contract_cmd = "{python} -m opal.contract.cli check --config {project_config} --base {base} --patch {patch} --out-dir {out}"
+metrics_measure_cmd = "{python} -m opal.metrics.cli measure --config {project_config} --checkout {target} --tier {tier} --out {out} --cache-dir {cache}"
+metrics_diff_cmd = "{python} -m opal.metrics.cli diff {base} {patch} --out {out}"
+
+[reward]
+hard_flags = ["undeclared_deletions", "blueprint_node_removed"]

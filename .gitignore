@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+/runs/
+/cache/
+/data/
+*.egg-info/
+/reports/
+/opal-bench/
+/preds.jsonl
+/tables.md

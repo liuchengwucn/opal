@@ -1,0 +1,66 @@
+cff-version: 1.2.0
+message: "If you use OPAL or OPAL-Bench, please cite the paper below."
+title: "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents"
+type: software
+license: MIT
+repository-code: "https://github.com/liuchengwucn/opal"
+version: 1.0.0
+authors:
+  - family-names: Liu
+    given-names: Chengwu
+  - family-names: Feng
+    given-names: Zijin
+  - family-names: Yuan
+    given-names: Ye
+  - family-names: Qin
+    given-names: Yifang
+  - family-names: Li
+    given-names: Botao
+  - family-names: Xie
+    given-names: Jiaxuan
+  - family-names: Li
+    given-names: Siqi
+  - family-names: Suo
+    given-names: Pu
+  - family-names: Bai
+    given-names: Haoli
+  - family-names: Yin
+    given-names: Yichun
+  - family-names: Shang
+    given-names: Lifeng
+  - family-names: Zhang
+    given-names: Ming
+preferred-citation:
+  type: article
+  title: "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents"
+  authors:
+    - family-names: Liu
+      given-names: Chengwu
+    - family-names: Feng
+      given-names: Zijin
+    - family-names: Yuan
+      given-names: Ye
+    - family-names: Qin
+      given-names: Yifang
+    - family-names: Li
+      given-names: Botao
+    - family-names: Xie
+      given-names: Jiaxuan
+    - family-names: Li
+      given-names: Siqi
+    - family-names: Suo
+      given-names: Pu
+    - family-names: Bai
+      given-names: Haoli
+    - family-names: Yin
+      given-names: Yichun
+    - family-names: Shang
+      given-names: Lifeng
+    - family-names: Zhang
+      given-names: Ming
+  journal: "arXiv preprint"
+  identifiers:
+    - type: other
+      value: "arXiv:2611.40707"
+  url: "https://arxiv.org/abs/2611.40707"
+  year: 2026

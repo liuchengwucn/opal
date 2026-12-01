@@ -1,0 +1,11 @@
+name = "PrimeNumberTheoremAnd"
+root_modules = ["PrimeNumberTheoremAnd"]
+blueprint_src = ".lake/build/blueprint/module"
+frontend = "leanarchitect"
+axiom_whitelist = []
+build_timeout_sec = 7200
+fingerprint_timeout_sec = 7200
+mathlib_cache = true
+
+[metrics]
+blueprint_stmt_envs = ["definition", "theorem", "lemma", "proposition", "corollary", "sublemma"]
